@@ -96,19 +96,19 @@ class Calculator:
 ```
 ### 함수 주석
 ```python
-    def add(self, a: float, b: float) -> float:
-        """
-        Adds two numbers and updates the result.
+def add(self, a: float, b: float) -> float:
+    """
+    Adds two numbers and updates the result.
 
-        Args:
-            a (float): The first number.
-            b (float): The second number.
+    Args:
+        a (float): The first number.
+        b (float): The second number.
 
-        Returns:
-            float: The result of the addition.
-        """
-        self.result = a + b
-        return self.result
+    Returns:
+        float: The result of the addition.
+    """
+    self.result = a + b
+    return self.result
 ```
 
 ---
@@ -216,17 +216,17 @@ class Calculator:
 ```
 ### function comment
 ```python
-    def add(self, a: float, b: float) -> float:
-        """
-        Adds two numbers and updates the result.
+def add(self, a: float, b: float) -> float:
+    """
+    Adds two numbers and updates the result.
 
-        Args:
-            a (float): The first number.
-            b (float): The second number.
+    Args:
+        a (float): The first number.
+        b (float): The second number.
 
-        Returns:
-            float: The result of the addition.
-        """
-        self.result = a + b
-        return self.result
+    Returns:
+        float: The result of the addition.
+    """
+    self.result = a + b
+    return self.result
 ```
