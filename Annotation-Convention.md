@@ -1,4 +1,4 @@
-이 페이지는 본 repo의 *Comment Annotation Convention*를 다룹니다. [https://danpatpang.github.io/tip/2018/04/12/Tip_java_comment/](https://danpatpang.github.io/tip/2018/04/12/Tip_java_comment/) , [https://kukuta.tistory.com/388](https://kukuta.tistory.com/388), ChatGPT를 참조했습니다. ([영어 버전](https://www.naver.com))
+이 페이지는 본 repo의 *Comment Annotation Convention*를 다룹니다. [https://danpatpang.github.io/tip/2018/04/12/Tip_java_comment/](https://danpatpang.github.io/tip/2018/04/12/Tip_java_comment/) , [https://kukuta.tistory.com/388](https://kukuta.tistory.com/388), ChatGPT를 참조했습니다. ([영어 버전](https://github.com/Orb-H/Ronnya/wiki/Annotation-Convention#english-version))
 
 ## `종류`
 
