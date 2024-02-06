@@ -67,11 +67,15 @@ Branches for preparing a new release. ex) `release/v1.3.0`
 
 Branches for general tasks or work items. ex) `task/update-readme`
 
+---
+
 ### Refactoring Branches
 
 > `refactor/<description>`
 
 Branches for refactoring efforts. ex) `refactor/cleanup-database-code`
+
+---
 
 ### Experimental Branches
 
@@ -79,11 +83,15 @@ Branches for refactoring efforts. ex) `refactor/cleanup-database-code`
 
 Branches for experimental or prototype features. ex) `experimental/new-dashboard-ui`
 
+---
+
 ### Environment-specific Branches
 
 > `env/<environment-name>`
 
 Branches for changes related to specific environments (e.g. staging, production). ex) `env/staging-setup`
+
+---
 
 ### Documentation Branches
 
@@ -91,8 +99,12 @@ Branches for changes related to specific environments (e.g. staging, production)
 
 Branches for documentation-related changes. ex) `docs/update-installation-guide`
 
+---
+
 ### Dependency Update Branches
 
 > `deps/<dependency-name>-update`
 
 Branches for updating dependencies. ex) `deps/reset-update`
+
+---
