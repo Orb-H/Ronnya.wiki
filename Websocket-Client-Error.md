@@ -29,7 +29,7 @@ WebSocketClient 인스턴스가 서버에 로그인하는 과정에서 발생하
 
 추가적으로 `e["login_info"]`에서 로그인을 시도했을 때 사용한 데이터를 참조할 수 있습니다. 해당 데이터는 `dict`입니다.
 
-## WebSocketClientLoginError
+## WebSocketClientFindUserError
 
 WebSocketClient 인스턴스가 유저 정보를 가져오는 과정에서 발생하는 오류를 의미합니다.
 
