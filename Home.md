@@ -4,7 +4,7 @@ This wiki contains contents below.
 
 ## Docs
 
-- About `WebSocketClient`
+- About `WebSocketClientError`
   - [Link](https://github.com/Orb-H/Ronnya/wiki/Websocket-Client-Error)
 
 ## Conventions
